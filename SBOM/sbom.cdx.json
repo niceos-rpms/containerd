@@ -1,0 +1,202 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://containerd.io/docs"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "Apache-2.0"
+          }
+        }
+      ],
+      "name": "containerd",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "containerd"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "2.1.4-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "0ce028263a93cbaa0b38302e870105df3bb3c953691e92cc23e76a967223fea9"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "03987308de4e527200b420ea8792ca112d24406ccf497610f6b12d80912eb350"
+        }
+      ],
+      "purl": "pkg:rpm/containerd@2.1.4-1",
+      "type": "library",
+      "version": "2.1.4-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "8c409f8a0ba6015cb365a95e039a0fc9f3663c891a26eb52c0fb8cd291ba75d4"
+        }
+      ],
+      "name": "v2.1.4.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://github.com/containerd/containerd/archive/refs/tags/v2.1.4.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "v2.1.4.tar.gz"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "6f27ed58eab7b804c093e97bf49284b7fb91a9c05a95d9ce1ce5313087a47455"
+        }
+      ],
+      "name": "containerd-config.toml",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "1"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://raw.githubusercontent.com/vmware/photon/refs/heads/master/SPECS/containerd/containerd-config.toml"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "containerd-config.toml"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "e20c4ae01abfb2cebcaefd2bb450790d578c27fc2df710639f863956220fa411"
+        }
+      ],
+      "name": "disable-containerd-by-default.preset",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "2"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://raw.githubusercontent.com/vmware/photon/refs/heads/master/SPECS/containerd/disable-containerd-by-default.preset"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "disable-containerd-by-default.preset"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "51dc75bf47366a1a962a8c684ce64fe84246c5436534767b03a157b098837a04"
+        }
+      ],
+      "name": "containerd-service.patch",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Patch"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://raw.githubusercontent.com/vmware/photon/refs/heads/master/SPECS/containerd/containerd-service.patch"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "containerd-service.patch"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://containerd.io/docs"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "Apache-2.0"
+          }
+        }
+      ],
+      "name": "containerd",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "containerd"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "2.1.4-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "0ce028263a93cbaa0b38302e870105df3bb3c953691e92cc23e76a967223fea9"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "03987308de4e527200b420ea8792ca112d24406ccf497610f6b12d80912eb350"
+        }
+      ],
+      "purl": "pkg:rpm/containerd@2.1.4-1",
+      "type": "library",
+      "version": "2.1.4-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

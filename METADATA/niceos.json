@@ -1,0 +1,146 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.55,
+      "cpe": "cpe:2.3:a:containerd:containerd:*:*:*:*:*:*:*:*",
+      "reason": "github containerd/containerd"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "btrfs-progs",
+      "btrfs-progs-devel",
+      "go >= 1.16",
+      "go-md2man",
+      "libseccomp",
+      "libseccomp-devel",
+      "systemd-devel"
+    ],
+    "Requires": [
+      "containerd = 2.1.4-1",
+      "libseccomp",
+      "runc",
+      "systemd"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/containerd@2.1.4-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "03987308de4e527200b420ea8792ca112d24406ccf497610f6b12d80912eb350",
+  "metadata_format": 2,
+  "package_dir": "containerd",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/containerd.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "v2.1.4.tar.gz",
+        "gost12": "25cbba25c431159f8d0b415777035d6310aad70d221d2b5644a7bcbd11bf9112",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "v2.1.4.tar.gz",
+        "remote_url": "https://github.com/containerd/containerd/archive/refs/tags/v2.1.4.tar.gz",
+        "sha256": "8c409f8a0ba6015cb365a95e039a0fc9f3663c891a26eb52c0fb8cd291ba75d4",
+        "size": 10614131,
+        "token": "https://github.com/containerd/containerd/archive/refs/tags/v2.1.4.tar.gz",
+        "wanted": "v2.1.4.tar.gz"
+      },
+      {
+        "dst_name": "containerd-config.toml",
+        "gost12": "dfe545e62143d6f7005cadcf673473ac942e66024d67dc09ac1652ace51bef13",
+        "index": 1,
+        "kind": "Source",
+        "pool_path": "containerd-config.toml",
+        "remote_url": "https://raw.githubusercontent.com/vmware/photon/refs/heads/master/SPECS/containerd/containerd-config.toml",
+        "sha256": "6f27ed58eab7b804c093e97bf49284b7fb91a9c05a95d9ce1ce5313087a47455",
+        "size": 362,
+        "token": "https://raw.githubusercontent.com/vmware/photon/refs/heads/master/SPECS/containerd/containerd-config.toml",
+        "wanted": "containerd-config.toml"
+      },
+      {
+        "dst_name": "disable-containerd-by-default.preset",
+        "gost12": "f3a1fbe27805dafb2740e7a094dead16604b7b10bb802494391d01606c24f25b",
+        "index": 2,
+        "kind": "Source",
+        "pool_path": "disable-containerd-by-default.preset",
+        "remote_url": "https://raw.githubusercontent.com/vmware/photon/refs/heads/master/SPECS/containerd/disable-containerd-by-default.preset",
+        "sha256": "e20c4ae01abfb2cebcaefd2bb450790d578c27fc2df710639f863956220fa411",
+        "size": 27,
+        "token": "https://raw.githubusercontent.com/vmware/photon/refs/heads/master/SPECS/containerd/disable-containerd-by-default.preset",
+        "wanted": "disable-containerd-by-default.preset"
+      },
+      {
+        "dst_name": "containerd-service.patch",
+        "gost12": "287b2fb274059ea1844b63a109c9b49e02895e1a8eaba5020c84eaaafdaca12a",
+        "index": 0,
+        "kind": "Patch",
+        "pool_path": "containerd-service.patch",
+        "remote_url": "https://raw.githubusercontent.com/vmware/photon/refs/heads/master/SPECS/containerd/containerd-service.patch",
+        "sha256": "51dc75bf47366a1a962a8c684ce64fe84246c5436534767b03a157b098837a04",
+        "size": 336,
+        "token": "https://raw.githubusercontent.com/vmware/photon/refs/heads/master/SPECS/containerd/containerd-service.patch",
+        "wanted": "containerd-service.patch"
+      }
+    ],
+    "patches_total": 1,
+    "sources_total": 3,
+    "total": 4
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "2.1.4-1",
+    "gost12": "389980208bd03378109f2824f0657300486dc92a18f8393800cdff2debc32f24",
+    "license": "Apache-2.0",
+    "name_tag": "containerd",
+    "preprocessed_sha256": "325076c19eeaf29b4b55bf8b88b5091b6e059113a3f3040f89928342be529b8e",
+    "release": "1",
+    "sha256": "0ce028263a93cbaa0b38302e870105df3bb3c953691e92cc23e76a967223fea9",
+    "summary": "Container runtime for Kubernetes and other orchestrators",
+    "url": "https://containerd.io/docs",
+    "version": "2.1.4"
+  },
+  "upstream_hints": {
+    "github": [
+      "containerd/containerd"
+    ],
+    "gitlab": [],
+    "hosts": [
+      "containerd.io",
+      "github.com",
+      "raw.githubusercontent.com"
+    ]
+  }
+}
