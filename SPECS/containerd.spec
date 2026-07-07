@@ -3,7 +3,7 @@
 %define gopath_comp        github.com/%{name}/%{name}
 
 Name:           containerd
-Version:        2.1.4
+Version:        2.3.2
 Release:        1%{?dist}
 Summary:        Container runtime for Kubernetes and other orchestrators
 Summary(ru):    Управление контейнерами для Kubernetes и других оркестраторов
@@ -137,5 +137,10 @@ make %{?_smp_mflags} DESTDIR=%{buildroot} PREFIX=%{_prefix} install-man
 %{_mandir}/man8/*
 
 %changelog
+* Tue Jul 07 2026 NiceOS Team <support@niceos.ru> - 2.3.2-1
+- EN: Update to upstream version 2.3.2. Security references: CVE-2026-47262, CVE-2026-50195, CVE-2026-53488, CVE-2026-53489, CVE-2026-53492.
+- RU: Обновление до upstream-версии 2.3.2. Упоминания безопасности: CVE-2026-47262, CVE-2026-50195, CVE-2026-53488, CVE-2026-53489, CVE-2026-53492.
+
+
 * Sat Jan 10 2026 NiceOS Team <niceos@ncsgp.ru> - 2.1.4-1
 - Initial build for NiceOS (Первая сборка для НАЙС.ОС)
