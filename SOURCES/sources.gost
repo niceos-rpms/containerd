@@ -1,4 +1,5 @@
+d4b77c5eebdce61d6dfe8c92b31902f28c6d80d884696863f5d40e5500defcfe  containerd-2.3.2-vendor.tar.xz
 dfe545e62143d6f7005cadcf673473ac942e66024d67dc09ac1652ace51bef13  containerd-config.toml
 287b2fb274059ea1844b63a109c9b49e02895e1a8eaba5020c84eaaafdaca12a  containerd-service.patch
 f3a1fbe27805dafb2740e7a094dead16604b7b10bb802494391d01606c24f25b  disable-containerd-by-default.preset
-25cbba25c431159f8d0b415777035d6310aad70d221d2b5644a7bcbd11bf9112  v2.1.4.tar.gz
+4062c181a741e3f7f959eeb69b1228c2d61b9aa5ee3f8b1bd3382054c43c6c1b  v2.3.2.tar.gz
