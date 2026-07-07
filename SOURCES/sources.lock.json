@@ -59,7 +59,7 @@
     "dir": "containerd",
     "dir_policy": "spec-basename",
     "epoch": null,
-    "evr": "2.1.4-1",
+    "evr": "2.3.2-1",
     "name": "containerd",
     "release": "1",
     "version": "2.1.4"

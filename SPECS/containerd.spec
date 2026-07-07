@@ -13,22 +13,22 @@ URL:            https://containerd.io/docs
 Source0:        https://github.com/containerd/containerd/archive/refs/tags/v%{version}.tar.gz
 Source1:        %{name}-config.toml
 Source2:        disable-%{name}-by-default.preset
+Source3:        %{name}-%{version}-vendor.tar.xz
 
 Patch0:         %{name}-service.patch
-# Patch1:       build-bin-gen-manpages-instead-of-using-go-run.patch
 
 Packager:       NICE SOFT GROUP LLC (ООО "НАЙС СОФТ ГРУПП") 5024245440 <niceos@ncsgp.ru>
 Vendor:         NiceSOFT
 Distribution:   NiceOS.Core
 BugURL:         https://bugs.niceos.ru/
-VCS:            https://specs.niceos.ru/rmps/%{name}
+VCS:            https://specs.niceos.ru/rpms/%{name}
 
 # Must be in sync with package version
 %define CONTAINERD_GITCOMMIT 75cb2b7193e4e490e9fbdc236c0e811ccaba3376
 
 BuildRequires:  btrfs-progs
 BuildRequires:  btrfs-progs-devel
-BuildRequires:  go >= 1.16
+BuildRequires:  go1.26 >= 1.26.3
 BuildRequires:  go-md2man
 BuildRequires:  libseccomp
 BuildRequires:  libseccomp-devel
@@ -83,15 +83,23 @@ cd %{name}-%{version}
 cd ..
 mv %{name}-%{version} src/%{gopath_comp}
 
+cd src/%{gopath_comp}
+# Unpack regenerated Go vendor dependencies.
+tar -xJf %{SOURCE3} --strip-components=1
+
 %build
 export GOPATH="${PWD}"
-export GO111MODULE=off
+export GOFLAGS="-mod=vendor"
+export GOTOOLCHAIN=local
+unset GO111MODULE
 
 cd src/%{gopath_comp}
 make %{?_smp_mflags} \
     VERSION=%{version} \
     REVISION=%{CONTAINERD_GITCOMMIT} \
     BUILDTAGS='seccomp selinux apparmor' \
+    GO_BUILD_FLAGS="-gcflags=-trimpath=${GOPATH}/src" \
+    EXTRA_FLAGS="" \
     binaries man
 
 %install
@@ -120,14 +128,12 @@ make %{?_smp_mflags} DESTDIR=%{buildroot} PREFIX=%{_prefix} install-man
 %config(noreplace) %{_sysconfdir}/%{name}/config.toml
 %{_bindir}/ctr
 %{_bindir}/%{name}
-# %{_bindir}/%{name}-shim
 %{_unitdir}/%{name}.service
 %{_presetdir}/50-%{name}.preset
 
 %files -n %{name}-extras
 %defattr(-,root,root)
 %{_bindir}/%{name}-shim-runc-v2
-# %{_bindir}/%{name}-shim-runc-v1
 %{_bindir}/%{name}-stress
 
 %files -n %{name}-doc
